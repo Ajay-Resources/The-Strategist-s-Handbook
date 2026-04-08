@@ -1,0 +1,21 @@
+{
+  "name": "The Strategist s Handbook",
+  "repository": "Ajay-Resources",
+  "organization": "Ajay-Resources",
+  "category": "strategy",
+  "type": "knowledge-notebook",
+  "description": "Strategic thinking, competitive analysis, and long-term planning",
+  "tags": [
+    "notebook",
+    "knowledge",
+    "insights",
+    "strategy",
+    "ajay-resources"
+  ],
+  "version": "1.0.0",
+  "created": "2026-04-08",
+  "updated": "2026-04-08",
+  "license": "MIT",
+  "author": "Ajay Prajapat",
+  "status": "active"
+}
